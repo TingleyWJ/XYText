@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "XYText", "XYText\XYText.csproj", "{BF376B09-A1FF-47AC-8565-6E3E8CC383C7}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "pk3DS.Core", "pk3DS.Core\pk3DS.Core.csproj", "{81F9954C-7E44-4E95-943A-B7076728527B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BF376B09-A1FF-47AC-8565-6E3E8CC383C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF376B09-A1FF-47AC-8565-6E3E8CC383C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF376B09-A1FF-47AC-8565-6E3E8CC383C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF376B09-A1FF-47AC-8565-6E3E8CC383C7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{81F9954C-7E44-4E95-943A-B7076728527B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81F9954C-7E44-4E95-943A-B7076728527B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81F9954C-7E44-4E95-943A-B7076728527B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81F9954C-7E44-4E95-943A-B7076728527B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A441CF87-E466-450B-A3F7-79E786B8BB0C}
+	EndGlobalSection
+EndGlobal
