@@ -273,11 +273,36 @@ public partial class TextEditor : Form
     {
         int currentRow = 0;
         try { currentRow = dgv.CurrentRow.Index; }
-        catch { dgv.Rows.Add(); }
+        catch {
+			dgv.AllowUserToResizeColumns = false;
+			DataGridViewColumn dgvLine = new DataGridViewTextBoxColumn
+			{
+				HeaderText = "Line",
+				DisplayIndex = 0,
+				Width = 32,
+				ReadOnly = true,
+				SortMode = DataGridViewColumnSortMode.NotSortable,
+			};
+			dgvLine.DefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleRight;
 
-        if (dgv.Rows.Count != 1 && (currentRow < dgv.Rows.Count || currentRow == 0))
+			var dgvText = new DataGridViewTextBoxColumn
+			{
+				HeaderText = "Text",
+				DisplayIndex = 1,
+				SortMode = DataGridViewColumnSortMode.NotSortable,
+				AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill,
+			};
+
+			dgv.Columns.Add(dgvLine);
+			dgv.Columns.Add(dgvText);
+			dgv.Rows.Add();
+			dgv.Rows[0].Cells[0].Value = "0";
+			return;
+		}
+
+        if (currentRow < dgv.Rows.Count)
         {
-            if (ModifierKeys != Keys.Control && currentRow != 0)
+            if (ModifierKeys != Keys.Control)
             {
                 if (WinFormsUtil.Prompt(MessageBoxButtons.YesNo, "Inserting in between rows will shift all subsequent lines.", "Continue?") != DialogResult.Yes)
                     return;
